@@ -14,6 +14,8 @@ https://wahidmubarrat.github.io/TicTacToe_WebApp/
 
 Player vs Player mode
 
+Player vs Computer mode
+
 Dynamic win detection
 
 Responsive UI
@@ -33,7 +35,11 @@ Convert academic OOP logic into Web UI/UX
 Improve frontend structure habits
 
 🛠️ Tech Stack
+
 Technology	Used For
+
 HTML	Structure of UI
+
 CSS	Styling + Layout
+
 JavaScript	Game Logic + Interactions
